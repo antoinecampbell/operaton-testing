@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotest = "6.2.7"
 operaton = "2.2.2"
 spring-boot = "4.2.0"
