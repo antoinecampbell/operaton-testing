@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.5.0"
-kotest = "6.2.7"
+kotest = "6.3.0"
 operaton = "2.2.3"
 spring-boot = "4.2.1"
 spring-dependency-management = "1.1.7"
